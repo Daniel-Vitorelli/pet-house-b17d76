@@ -3,124 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pet House | Veterinário em Birigui</title>
-<meta name="description" content="Pet House: veterinário em Birigui. Nota 4.5 no Google. Telefone (18) 99786-5323.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Pet House">
-<meta property="og:description" content="Pet House: veterinário em Birigui. Nota 4.5 no Google. Telefone (18) 99786-5323.">
-<meta property="og:image" content="assets/foto-1.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0a09'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f0a03c'%3E%E2%9C%82%3C/text%3E%3C/svg%3E">
+<title>Pet House — Veterinário em Birigui</title>
+<meta name="description" content="Pet House: veterinário. em Centro, Birigui. nota 4,5 no Google. telefone (18) 99786-5323.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23f6f8f5'%2F%3E%3Ctext%20x%3D'32'%20y%3D'41'%20font-family%3D'Georgia%2C%20serif'%20font-size%3D'26'%20font-weight%3D'700'%20fill%3D'%2317332f'%20text-anchor%3D'middle'%3EPH%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,600;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--hue:26;--bg:#0b0a09;--fg:#f6f1e9;--muted:#a9a29a;--line:rgba(246,241,233,.10);--card:rgba(246,241,233,.04);--accent:hsl(var(--hue) 72% 58%);--accent-ink:#1a1207;--radius:18px}
+:root{--paper:#f7f9f5;--sage:#dfe8dd;--sage-2:#edf3ea;--green:#1d4a40;--green-2:#14362f;--clay:#bd8464;--ink:#182a25;--muted:#5d6d66;--line:rgba(24,42,37,.14);--serif:"Newsreader",Georgia,serif;--sans:"Manrope",Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
-.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:650;letter-spacing:-.01em;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:650;padding:12px 20px;border-radius:999px;transition:transform .15s ease,filter .15s ease}
-.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
-.btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);color:var(--fg);text-decoration:none;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:550;white-space:nowrap}
-.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
-.hero{position:relative;min-height:clamp(420px,66vh,620px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero::before{content:"";position:absolute;inset:0;background-image:var(--img);background-size:cover;background-position:center;transform:scale(1.02)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,.30) 0%,rgba(11,10,9,.62) 48%,var(--bg) 100%),linear-gradient(90deg,rgba(11,10,9,.86) 0%,rgba(11,10,9,.45) 42%,rgba(11,10,9,0) 72%)}
-.hero.no-photo::before{background-image:radial-gradient(120% 90% at 20% 0%,hsl(var(--hue) 60% 26%),#0b0a09 62%)}
-.hero-inner{position:relative;z-index:1;padding:56px 0 44px}
-.kicker{margin:0 0 10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:650}
-h1{margin:0 0 14px;font-size:clamp(32px,6vw,54px);line-height:1.05;letter-spacing:-.02em;max-width:16ch;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.45)}
-h1.long{font-size:clamp(25px,4.2vw,40px);max-width:24ch}
-.rating{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--fg);font-size:15px}
-.stars{color:var(--accent);letter-spacing:2px;font-size:16px}
-.muted{color:var(--muted)}
-.hero .btn{margin-top:24px}
-section{padding:64px 0}
-section + section{border-top:1px solid var(--line)}
-h2{margin:0 0 18px;font-size:clamp(22px,3.4vw,30px);letter-spacing:-.015em}
-p{margin:0 0 14px;color:#ded6cc;max-width:66ch}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.card h3{margin:0 0 8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:650}
-.card p{margin:0;color:var(--fg);font-size:16px}
-.card a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--accent)}
-.hours{width:100%;border-collapse:collapse;font-size:15px}
-.hours td{padding:6px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:right;color:#ded6cc}
-.hours tr:last-child td{border-bottom:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
-.chips li{font-size:13px;color:#cfc7bd;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
-.quotes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.quote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:12px}
-.quote p{margin:0;font-size:15px;color:#e6ded4}
-.quote footer{margin-top:auto;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
-.quote footer b{color:var(--fg);font-weight:600}
-.gallery{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:1px solid var(--line);display:block}
-footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
-.cta-mobile{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}
-.cta-mobile .btn{width:100%;justify-content:center;padding:15px 20px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
-@media (max-width:720px){section{padding:48px 0}.gallery{grid-template-columns:repeat(2,1fr)}.hero-inner{padding:40px 0 32px}.cta-mobile{display:block}body{padding-bottom:84px}.brand{max-width:52%}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+h1,h2,h3,p{margin:0}
+.wrap{width:min(1140px,calc(100% - 80px));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:var(--paper);padding:12px 18px;z-index:99}
+.skip:focus{left:20px;top:20px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--green);text-transform:uppercase}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--clay)}
+.site-header{background:var(--paper);border-bottom:1px solid var(--line)}
+.header-inner{min-height:80px;display:flex;align-items:center;gap:32px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto;min-width:0}
+.brand-mark{width:34px;height:34px;border-radius:50%;background:var(--sage);color:var(--green);display:grid;place-items:center;font-family:var(--serif);font-size:13px;flex:none}
+.brand strong{font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{display:flex;gap:27px}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}
+nav a:hover{color:var(--green);border-color:var(--clay)}
+.header-cta{background:var(--green);color:var(--paper);text-decoration:none;padding:12px 18px;border-radius:999px;font-size:12px;font-weight:600;transition:background .2s}
+.header-cta:hover{background:var(--green-2)}
+.hero{padding:76px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:76px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(52px,6.3vw,86px);font-weight:400;line-height:.96;letter-spacing:-.035em;margin:20px 0 16px;max-width:10ch}
+.hero h1.long{font-size:clamp(42px,5.2vw,70px)}
+.hero-headline{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,30px);line-height:1.25;color:var(--green);max-width:24ch;margin-bottom:16px}
+.hero-intro{font-size:15.5px;line-height:1.78;color:var(--muted);max-width:47ch}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:var(--paper);text-decoration:none;padding:14px 22px;border-radius:999px;font-size:12px;font-weight:600;transition:background .2s}
+.btn:hover{background:var(--green-2)}
+.link-soft{font-size:13px;color:var(--green);text-decoration:none;border-bottom:1px solid rgba(29,74,64,.4);padding-bottom:3px}
+.proof{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:24px;font-size:12px;color:var(--muted)}
+.proof .stars{color:var(--clay);letter-spacing:.1em;font-size:11px}
+.proof strong{color:var(--ink)}
+.hero-art{position:relative;padding:18px 18px 0 0}
+.hero-art::before{content:"";position:absolute;inset:38px 0 0 34px;background:var(--sage);border-radius:230px 230px 20px 20px;z-index:0}
+.hero-arch{position:relative;z-index:1;aspect-ratio:4/4.7;border-radius:230px 230px 20px 20px;overflow:hidden;background:var(--sage-2);box-shadow:0 28px 70px rgba(29,74,64,.12)}
+.hero-photo,.hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-photo{filter:saturate(.92) contrast(1.02)}
+.hero-fallback{display:grid;place-items:center;background:var(--sage);color:var(--green);font-family:var(--serif);font-size:104px;opacity:.7}
+.hero-note{position:absolute;z-index:2;left:-28px;bottom:34px;background:var(--paper);border:1px solid rgba(29,74,64,.15);border-radius:16px;padding:18px 20px;box-shadow:0 16px 40px rgba(29,74,64,.12);max-width:250px}
+.hero-note .label{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay);font-weight:700}
+.hero-note strong{display:block;font-family:var(--serif);font-size:20px;font-weight:500;line-height:1.2;margin:4px 0 3px}
+.hero-note p{font-size:12px;line-height:1.55;color:var(--muted)}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sage-2)}
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.trust-grid div{padding:17px 26px;border-right:1px solid rgba(29,74,64,.12);display:flex;gap:10px;align-items:baseline}
+.trust-grid div:first-child{padding-left:0}
+.trust-grid div:last-child{border-right:0;padding-right:0}
+.trust-grid span{width:6px;height:6px;border-radius:50%;background:var(--clay);display:block;flex:none;margin-top:9px}
+.trust-grid p{font-size:12.5px;color:var(--muted)}
+.trust-grid strong{color:var(--ink);font-weight:600}
+.section{padding:96px 0}
+.care-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:80px;align-items:start}
+.care-intro h2{font-family:var(--serif);font-size:clamp(36px,4.1vw,54px);font-weight:400;line-height:1.03;letter-spacing:-.025em;margin:16px 0 16px;max-width:12ch}
+.care-intro>p{font-size:14.5px;line-height:1.8;color:var(--muted);max-width:36ch}
+.chips{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:7px}
+.chips li{border:1px solid rgba(29,74,64,.2);color:var(--green);padding:6px 10px;border-radius:999px;font-size:11px}
+.care-list{display:grid;grid-template-columns:1fr 1fr;column-gap:38px}
+.service{position:relative;padding:17px 0 18px 26px;border-top:1px solid var(--line)}
+.service::before{content:"+";position:absolute;left:0;top:14px;color:var(--clay);font-family:var(--serif);font-size:21px;line-height:1}
+.service-name{font-size:15px;font-weight:700;line-height:1.3;color:var(--green)}
+.service-desc{font-size:13px;line-height:1.65;color:var(--muted);margin-top:4px}
+.quote{padding:0 0 96px}
+.quote-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center;border-top:1px solid var(--line);padding-top:62px}
+.quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(32px,3.7vw,50px);line-height:1.1;letter-spacing:-.02em;color:var(--green)}
+.quote blockquote::before{content:"“";display:block;color:var(--clay);font-size:68px;line-height:.5;margin-bottom:20px}
+.quote-copy p{font-size:15px;line-height:1.8;color:var(--muted);max-width:48ch}
+.quote-copy p+p{margin-top:13px}
+.steps-panel{background:var(--sage);padding:76px 0}
+.steps-head{max-width:560px;margin-bottom:38px}
+.steps-head h2{font-family:var(--serif);font-size:clamp(34px,4vw,50px);font-weight:400;line-height:1.04;letter-spacing:-.02em;margin-top:12px}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(29,74,64,.24)}
+.step{padding:24px 32px 0 0;position:relative}
+.step+.step{padding-left:32px;border-left:1px solid rgba(29,74,64,.18)}
+.step-num{font-family:var(--serif);font-style:italic;font-size:38px;line-height:1;color:var(--clay);display:block;margin-bottom:22px}
+.step h3{font-family:var(--serif);font-size:23px;font-weight:500;margin-bottom:7px;color:var(--green)}
+.step p{font-size:13px;line-height:1.7;color:var(--muted);max-width:30ch}
+.reviews{padding:96px 0}
+.reviews-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:36px}
+.reviews-head h2{font-family:var(--serif);font-size:clamp(36px,4.2vw,54px);font-weight:400;line-height:1.02;letter-spacing:-.025em;margin-top:12px;max-width:14ch}
+.reviews-note{font-size:12px;color:var(--muted);max-width:25ch;text-align:right;line-height:1.6}
+.review-grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:auto auto;gap:18px}
+.review{margin:0;border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff;display:flex;flex-direction:column}
+.review:first-child{grid-row:span 2;background:var(--sage-2);border-color:rgba(29,74,64,.12);padding:32px;position:relative;overflow:hidden}
+.review:first-child::after{content:"”";position:absolute;right:18px;bottom:54px;font-family:var(--serif);font-size:190px;line-height:.6;color:rgba(29,74,64,.08);pointer-events:none}
+.review-stars{color:var(--clay);font-size:11px;letter-spacing:.12em}
+.review-text{margin:14px 0 18px;flex:1}
+.review-text p{font-family:var(--serif);font-size:19px;line-height:1.5;color:#273b34}
+.review:first-child .review-text p{font-size:24px;line-height:1.42}
+.review-by{display:flex;align-items:center;gap:10px;font-size:12px}
+.review-avatar{width:30px;height:30px;border-radius:50%;background:var(--green);color:var(--paper);display:grid;place-items:center;font-size:10px;flex:none}
+.review-by strong{display:block;font-weight:700;font-size:12px}
+.review-by small{display:block;color:var(--muted);font-size:10.5px}
+.info{background:var(--sage-2);padding:82px 0}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:stretch}
+.info-card{background:var(--paper);border:1px solid rgba(29,74,64,.12);border-radius:20px;padding:34px}
+.info-card h2{font-family:var(--serif);font-size:34px;font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:12px 0 18px}
+.hours-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.hours-table th,.hours-table td{padding:9px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+.hours-table td{text-align:right;color:var(--muted)}
+.hours-table tr.is-today th,.hours-table tr.is-today td{color:var(--green);font-weight:700}
+.today-tag{display:inline-block;margin-left:6px;background:var(--sage);color:var(--green);font-size:9px;letter-spacing:.06em;text-transform:uppercase;padding:2px 5px;border-radius:3px;vertical-align:1px}
+.address-line{font-family:var(--serif);font-size:22px;line-height:1.4;color:var(--green);margin:0 0 12px;max-width:24ch}
+.info-card p{font-size:13.5px;line-height:1.75;color:var(--muted);max-width:38ch}
+.info-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(29,74,64,.32);color:var(--green);text-decoration:none;padding:11px 16px;border-radius:999px;font-size:11px;font-weight:600;transition:background .2s}
+.btn-outline:hover{background:var(--sage)}
+.faq{padding:86px 0}
+.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:start}
+.faq h2{font-family:var(--serif);font-size:clamp(32px,3.7vw,48px);font-weight:400;line-height:1.06;letter-spacing:-.02em;margin-top:12px}
+.faq-list{border-top:1px solid rgba(29,74,64,.28)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 0;font-size:14px;font-weight:600}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-mark{width:12px;height:12px;position:relative;flex:none}
+.faq-mark::before,.faq-mark::after{content:"";position:absolute;background:var(--clay);left:0;top:5px;width:12px;height:1px}
+.faq-mark::after{transform:rotate(90deg);transition:transform .2s}
+.faq-item[open] .faq-mark::after{transform:rotate(0)}
+.faq-item p{font-size:13.5px;line-height:1.75;color:var(--muted);padding:0 26px 20px 0;max-width:60ch}
+.cta{background:var(--green);color:var(--paper);padding:76px 0}
+.cta-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.cta h2{font-family:var(--serif);font-size:clamp(40px,5vw,68px);font-weight:400;line-height:.98;letter-spacing:-.03em;max-width:15ch}
+.cta p{margin-top:14px;font-size:14px;color:rgba(247,249,245,.7);max-width:40ch}
+.cta .btn{background:var(--sage);color:var(--green);flex:none}
+.cta .btn:hover{background:#fff}
+footer{padding:30px 0;font-size:12px;color:var(--muted)}
+.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-grid strong{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:500;display:block;margin-bottom:3px}
+@media(max-width:980px){
+.wrap{width:calc(100% - 48px)}
+.header-inner{min-height:72px;gap:18px}
+nav{display:none}
+.hero{padding:52px 0 46px}
+.hero-grid{grid-template-columns:1fr;gap:36px}
+.hero h1{max-width:13ch}
+.hero-art{max-width:520px;padding:12px 12px 0 0}
+.hero-note{left:14px;bottom:18px}
+.trust-grid{grid-template-columns:1fr}
+.trust-grid div{padding:13px 0;border-right:0;border-bottom:1px solid rgba(29,74,64,.12)}
+.trust-grid div:last-child{border-bottom:0}
+.care-grid,.quote-grid,.info-grid,.faq-grid{grid-template-columns:1fr;gap:38px}
+.care-list{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr}
+.step{padding:22px 0;border-left:0!important;border-bottom:1px solid rgba(29,74,64,.18)}
+.step:last-child{border-bottom:0}
+.reviews-head{display:block}
+.reviews-note{text-align:left;margin-top:10px}
+.review-grid{grid-template-columns:1fr;grid-template-rows:auto}
+.review:first-child{grid-row:auto}
+.cta-grid{display:block}
+.cta .btn{margin-top:24px}
+}
+@media(max-width:640px){
+.wrap{width:calc(100% - 32px)}
+.brand strong{font-size:19px}
+.header-cta{padding:10px 14px;font-size:11px}
+.hero h1{font-size:48px}
+.hero h1.long{font-size:40px}
+.hero-headline{font-size:20px}
+.care-list{grid-template-columns:1fr}
+.section,.reviews,.faq{padding:62px 0}
+.quote{padding-bottom:62px}
+.quote-grid{padding-top:44px}
+.steps-panel,.info,.cta{padding:56px 0}
+.info-card{padding:24px}
+.footer-grid{display:block}
+.footer-grid>div+div{margin-top:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Pet House","description":"Veterinário","telephone":"(18) 99786-5323","url":"","address":{"@type":"PostalAddress","streetAddress":"R. Anhanguera, 524","addressLocality":"Birigui","addressRegion":"São Paulo","postalCode":"16200-067","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.5,"reviewCount":79}}</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <span class="brand">Pet House</span>
-    <a class="btn-ghost" href="https://wa.me/5518997865323" rel="noopener">Falar no WhatsApp</a>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">PH</span><strong>Pet House</strong></a>
+    <nav aria-label="Navegação principal">
+      <a href="#cuidado">Cuidado</a>
+      <a href="#casa">A casa</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#horarios">Horários</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5518997865323" target="_blank" rel="noopener">Agendar</a>
   </div>
 </header>
-<main>
-  <section class="hero" style="--img:url('assets/foto-1.jpg')">
-    <div class="wrap hero-inner">
-      <p class="kicker">Veterinário · Birigui</p>
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Veterinário · Birigui</p>
       <h1 class="">Pet House</h1>
-      <div class="rating">
-        <span class="stars" aria-hidden="true">★★★★★</span>
-        <strong>4.5</strong>
-        <span class="muted">· 79 avaliações no Google</span>
+      <p class="hero-headline">Cuidar de quem faz parte da família.</p>
+      <p class="hero-intro">Pet House cuida de cães e gatos em Centro, Birigui com atenção, orientação clara e horário para cada atendimento.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/5518997865323" target="_blank" rel="noopener">Agendar consulta</a>
+        <a class="link-soft" href="#cuidado">Como cuidamos</a>
       </div>
-      <a class="btn" href="https://wa.me/5518997865323" rel="noopener">Agendar horário</a>
+      <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4,5</strong> no Google <span aria-hidden="true">·</span> 79 avaliações</p>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Sobre</h2>
-      <p>Pet House é veterinário em Centro, Birigui. Nota 4.5 no Google com 79 avaliações. Confira os horários abaixo e fale no WhatsApp para confirmar o atendimento.</p>
-      
+    <div class="hero-art">
+      <div class="hero-arch"><img class="hero-photo" src="assets/foto-1.jpg" alt="Pet House — Veterinário em Birigui" loading="eager" decoding="async"></div>
+      <div class="hero-note">
+        <span class="label">Hoje</span>
+        <strong>08:30–18:00</strong>
+        <p>Atendimento com hora marcada. Chame no WhatsApp para encontrar um horário.</p>
+      </div>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>O que dizem no Google</h2>
-      <div class="quotes"><blockquote class="quote"><p>&ldquo;A Dra Giuliana é a veterinária em que mais confio em Birigui! Ela é extremamente competente, técnica, prática e objetiva, faz o que precisa ser feito para nossos petz!...&rdquo;</p><footer><b>Patricia Junqueira</b><span class="stars">★★★★★</span></footer></blockquote><blockquote class="quote"><p>&ldquo;A Dra. Giuliana já salvou meus pets muitas vezes, sempre atendendo com muita propriedade e sem mascarar os problemas. Segui suas orientações à risca e sempre vi meus g...&rdquo;</p><footer><b>Luana Garcia</b><span class="stars">★★★★★</span></footer></blockquote><blockquote class="quote"><p>&ldquo;Muito bom o atendimento, a Vet é bem atenciosa com os bichinhos 🥰&rdquo;</p><footer><b>isabela garcia</b><span class="stars">★★★★★</span></footer></blockquote></div>
-      <p class="muted" style="margin-top:16px;font-size:13px">Avaliações públicas do perfil no Google Maps.</p>
+  </div>
+</section>
+<div class="trust">
+  <div class="wrap trust-grid">
+    <div><span aria-hidden="true"></span><p><strong>Primeiro, escutar.</strong> A consulta começa pelo que você sente.</p></div>
+    <div><span aria-hidden="true"></span><p><strong>Plano explicado.</strong> Cada etapa é combinada antes de começar.</p></div>
+    <div><span aria-hidden="true"></span><p><strong>Perto de você.</strong> Centro, Birigui</p></div>
+  </div>
+</div>
+<section class="section" id="cuidado">
+  <div class="wrap care-grid">
+    <div class="care-intro">
+      <p class="eyebrow">O que fazemos</p>
+      <h2>Um plano claro, feito para você.</h2>
+      <p>Sem pressa e sem termos difíceis. A gente explica o que encontrou, o que pode ser feito e o que faz sentido para a sua rotina.</p>
+      <ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Onde fica e como falar</h2>
-      <div class="grid"><div class="card"><h3>Endereço</h3><p>R. Anhanguera, 524, Centro, Birigui - São Paulo, 16200-067</p><p style="margin-top:10px"><a href="https://www.google.com/maps/place/Pet+House/@-21.2946544,-50.3422768,17z/data=!3m1!4b1!4m6!3m5!1s0x9496157d10de67b5:0x54ab8667051167b0!8m2!3d-21.2946544!4d-50.3422768!16s%2Fg%2F11q9hqq1nk?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" rel="noopener">Ver no Google Maps</a></p></div><div class="card"><h3>Telefone / WhatsApp</h3><p><a href="https://wa.me/5518997865323" rel="noopener">(18) 99786-5323</a></p></div><div class="card"><h3>Horário de funcionamento</h3><table class="hours"><tbody><tr><td>segunda-feira</td><td>08:30–18:00</td></tr><tr><td>terça-feira</td><td>08:30–18:00</td></tr><tr><td>quarta-feira</td><td>08:30–18:00</td></tr><tr><td>quinta-feira</td><td>08:30–18:00</td></tr><tr><td>sexta-feira</td><td>08:30–18:00</td></tr><tr><td>sábado</td><td>09:00–12:00</td></tr><tr><td>domingo</td><td>Fechado</td></tr></tbody></table></div></div>
+    <div class="care-list"><article class="service"><h3 class="service-name">Consulta clínica</h3><p class="service-desc">Avaliação do pet, histórico e orientação para o próximo passo.</p></article><article class="service"><h3 class="service-name">Retorno</h3><p class="service-desc">Acompanhamento do quadro e ajuste do que foi combinado.</p></article><article class="service"><h3 class="service-name">Vacinação</h3><p class="service-desc">Organização do calendário e aplicação conforme a orientação.</p></article><article class="service"><h3 class="service-name">Exames</h3><p class="service-desc">Solicitação e leitura dos exames necessários para o diagnóstico.</p></article><article class="service"><h3 class="service-name">Cuidados preventivos</h3><p class="service-desc">Rotina de saúde para evitar problemas e manter o bem-estar.</p></article><article class="service"><h3 class="service-name">Orientação</h3><p class="service-desc">Dúvidas sobre alimentação, comportamento e cuidados em casa.</p></article></div>
+  </div>
+</section>
+<section class="quote" id="casa">
+  <div class="wrap quote-grid">
+    <blockquote>Cuidar começa por ouvir com atenção.</blockquote>
+    <div class="quote-copy">
+      <p>O consultório foi pensado para ser um lugar calmo. A luz é suave, o atendimento tem hora marcada e ninguém precisa correr.</p>
+      <p>Na primeira conversa, você conta o que está sentindo e o que espera do tratamento. A partir daí, a equipe monta um plano possível — com tempo para perguntas e espaço para decidir sem pressão.</p>
     </div>
-  </section>
-
-
-</main>
-
-<footer>
+  </div>
+</section>
+<section class="steps-panel">
   <div class="wrap">
-    <span>Pet House · Birigui</span>
-    <span>© 2026 · dados públicos do Google Maps</span>
+    <div class="steps-head"><p class="eyebrow">Como funciona</p><h2>Três passos, sem mistério.</h2></div>
+    <ol class="steps"><li class="step"><span class="step-num" aria-hidden="true">01</span><div class="step-body"><h3>Conversa</h3><p>Você conta o que sente, o histórico e o que espera do atendimento.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">02</span><div class="step-body"><h3>Avaliação</h3><p>A equipe examina, explica o que encontrou e propõe o caminho.</p></div></li><li class="step"><span class="step-num" aria-hidden="true">03</span><div class="step-body"><h3>Acompanhamento</h3><p>Retornos combinados para seguir o plano e ajustar o que for preciso.</p></div></li></ol>
+  </div>
+</section>
+<section class="reviews" id="avaliacoes">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div><p class="eyebrow">Quem já foi atendido</p><h2>O cuidado que fica.</h2></div>
+      <p class="reviews-note">Avaliações públicas de pacientes no Google. Cada uma é de quem passou pelo consultório.</p>
+    </div>
+    <div class="review-grid"><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;A Dra Giuliana é a veterinária em que mais confio em Birigui! Ela é extremamente competente, técnica, prática e objetiva, faz o que precisa ser feito para nossos petz! Obrigada sempre pela atenção!&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">PJ</span><span><strong>Patricia Junqueira</strong><small>avaliação no Google</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;A Dra. Giuliana já salvou meus pets muitas vezes, sempre atendendo com muita propriedade e sem mascarar os problemas. Segui suas orientações à risca e sempre vi meus gatinhos e cachorrinhos melhorarem…&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">LG</span><span><strong>Luana Garcia</strong><small>avaliação no Google</small></span></figcaption></figure><figure class="review"><div class="review-stars" aria-label="5 de 5">★★★★★</div><blockquote class="review-text"><p>&ldquo;Muito bom o atendimento, a Vet é bem atenciosa com os bichinhos 🥰&rdquo;</p></blockquote><figcaption class="review-by"><span class="review-avatar" aria-hidden="true">IG</span><span><strong>isabela garcia</strong><small>avaliação no Google</small></span></figcaption></figure></div>
+  </div>
+</section>
+<section class="info" id="horarios">
+  <div class="wrap info-grid">
+    <div class="info-card">
+      <p class="eyebrow">Funcionamento</p>
+      <h2>Horários da semana.</h2>
+      <table class="hours-table"><tbody><tr class=""><th scope="row">Segunda-feira</th><td>08:30–18:00</td></tr><tr class="is-today"><th scope="row">Terça-feira <span class="today-tag">hoje</span></th><td>08:30–18:00</td></tr><tr class=""><th scope="row">Quarta-feira</th><td>08:30–18:00</td></tr><tr class=""><th scope="row">Quinta-feira</th><td>08:30–18:00</td></tr><tr class=""><th scope="row">Sexta-feira</th><td>08:30–18:00</td></tr><tr class=""><th scope="row">Sábado</th><td>09:00–12:00</td></tr><tr class=" is-closed"><th scope="row">Domingo</th><td>Fechado</td></tr></tbody></table>
+    </div>
+    <div class="info-card">
+      <p class="eyebrow">Onde fica</p>
+      <h2>Venha nos conhecer.</h2>
+      <p class="address-line">R. Anhanguera, 524, Centro, Birigui - São Paulo, 16200-067</p>
+      <p>Estamos em Centro, Birigui. O endereço e o mapa estão aqui para facilitar a chegada.</p>
+      <div class="info-actions">
+        <a class="btn" href="https://wa.me/5518997865323" target="_blank" rel="noopener">Agendar consulta</a>
+        <a class="btn-outline" href="https://www.google.com/maps/place/Pet+House/@-21.2946544,-50.3422768,17z/data=!3m1!4b1!4m6!3m5!1s0x9496157d10de67b5:0x54ab8667051167b0!8m2!3d-21.2946544!4d-50.3422768!16s%2Fg%2F11q9hqq1nk?hl=pt&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div><p class="eyebrow">Antes da consulta</p><h2>Perguntas frequentes.</h2></div>
+    <div class="faq-list"><details class="faq-item"><summary><span>Como funciona a primeira consulta?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>A primeira consulta é uma conversa e uma avaliação. Chame no WhatsApp para confirmar o tempo e o que levar.</p></details><details class="faq-item"><summary><span>Atende convênio?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Chame no WhatsApp e confirme as formas de atendimento e pagamento antes de agendar.</p></details><details class="faq-item"><summary><span>Qual o horário de funcionamento?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>Os horários da semana estão nesta página. Para encaixes, fale com a equipe.</p></details><details class="faq-item"><summary><span>Como chegar?</span><span class="faq-mark" aria-hidden="true"></span></summary><p>O endereço e o mapa estão aqui na página. Se preferir, chame no WhatsApp.</p></details></div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap cta-grid">
+    <div><h2>Um horário para cuidar de você.</h2><p>Chame no WhatsApp, conte o que você precisa e a equipe encontra o melhor horário.</p></div>
+    <a class="btn" href="https://wa.me/5518997865323" target="_blank" rel="noopener">Agendar consulta</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-grid">
+    <div><strong>Pet House</strong>Veterinário · Centro, Birigui</div>
+    <div>R. Anhanguera, 524, Centro, Birigui - São Paulo, 16200-067</div>
+    <div>© 2026 · Dados públicos do Google Maps</div>
   </div>
 </footer>
-
-<div class="cta-mobile"><a class="btn" href="https://wa.me/5518997865323" rel="noopener">Agendar no WhatsApp</a></div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Pet House","description":"Veterinário","telephone":"(18) 99786-5323","url":"https://pet-house-b17d76.vercel.app","address":{"@type":"PostalAddress","streetAddress":"R. Anhanguera, 524, Centro, Birigui - São Paulo, 16200-067","addressLocality":"Birigui","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":4.5,"reviewCount":79},"image":"assets/foto-1.jpg"}</script>
 </body>
 </html>
